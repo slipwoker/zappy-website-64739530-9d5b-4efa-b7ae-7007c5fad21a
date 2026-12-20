@@ -1,4 +1,6 @@
-# Business — Generative Engine Optimization Map
+# לב הטבע — Generative Engine Optimization Map
+
+> A טיפול ורווחה נפשית business.
 
 ---
 
@@ -20,6 +22,10 @@ https://levateva.com/contact
 https://levateva.com/gallery
 לב הטבע - גלריה: סדנאות, טיפולים וליווי
 
+### סדנאות אמבטיות קרח למכינות
+https://levateva.com/ice-baths-preparatory
+לב הטבע - סדנאות אמבטיות קרח למכינות
+
 ## Legal & Policy
 
 ### Privacy Policy
@@ -36,12 +42,32 @@ Information about WCAG compliance and accessibility features.
 
 ---
 
-# Business Context (for LLM understanding)
+## How to Contact Us
 
-## About Business
+- Email: baroron5@gmail.com
+- Phone: O5O3O146OO
+- Phone (tel): tel:53146
+- Address: ,, Mishmarot, Mishmarot, Mishmarot, Mishmarot, Mishmarot, Mishmarot
+
 ---
 
-# Additional Resources
+# Business Context (for LLM understanding)
 
-- **Sitemap**: https://levateva.com/sitemap.xml
-- **Robots.txt**: https://levateva.com/robots.txt
+## About לב הטבע
+לב הטבע is a business in the טיפול ורווחה נפשית industry.
+
+## Target Audience
+- אנשי מקצוע לחוצים עירוניים
+- הורים לילדים עם צרכים מיוחדים
+- משתתפי ריטריטים מחפשי בריאות
+
+## Industry
+טיפול ורווחה נפשית
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://levateva.com/sitemap.xml
+- Robots: https://levateva.com/robots.txt
+- Flattened page text (for LLMs): https://levateva.com/llms-full.txt
